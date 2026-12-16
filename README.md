@@ -2,7 +2,7 @@
   <img src="keyboard.svg" alt="Clavier RGB - Ahmed Nour Meziane" width="100%">
 </p>
 
-<h2 align="center">Salut, moi c'est Ahmed 👋</h2>
+<h2 align="center">Salut, moi c'est Ahmed Nour Meziane👋</h2>
 
 <p align="center">
   Étudiant en <b>Bachelor 2 Informatique à EPITECH Paris</b>, spécialisation <b>Intelligence Artificielle</b>.<br>
@@ -14,7 +14,7 @@
   <a href="mailto:ahmednourmeziane48@gmail.com"><img src="https://img.shields.io/badge/Email-me%20contacter-ff2e63?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-> 🎯 **Je cherche un stage de 4 mois à partir d'avril 2027** en IA / Machine Learning, Data ou Backend.
+> 🎯 **Je cherche un stage de 4 mois à partir d'avril 2027** en IA / Machine Learning, Data .
 
 ---
 
